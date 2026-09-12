@@ -1,0 +1,42 @@
+workdir:
+  /rhome/naotok/bigdata/Ptbp1_astrocyte/Ptbp1_KO_Immature
+container:
+  docker://naotokubota/shiba:v0.7.1
+gtf:
+  /rhome/naotok/bigdata/genome_annotation/Mouse/Mus_musculus.GRCm38.102.gtf
+experiment_table:
+  /rhome/naotok/PTBP_scRNAseq/scripts/Aldh1l1Cre/splicing/experiment_table_Ptbp1_KO_Immature.tsv
+unannotated:
+  True
+
+# Junction read filtering
+minimum_anchor_length:
+  6
+minimum_intron_length:
+  70
+maximum_intron_length:
+  500000
+strand:
+  XS
+
+# PSI calculation
+only_psi:
+  False
+only_psi_group:
+  False
+fdr:
+  0.05
+delta_psi:
+  0.1
+reference_group:
+  Ref
+alternative_group:
+  Alt
+minimum_reads:
+  10
+individual_psi:
+  True
+ttest:
+  True
+excel:
+  False

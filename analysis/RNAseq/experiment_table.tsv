@@ -1,0 +1,7 @@
+sample	bam	group
+WT_M_1	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/WT_M_1/WT_M_1_Aligned.out.bam	Ref
+WT_M_2	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/WT_M_2/WT_M_2_Aligned.out.bam	Ref
+WT_F_6	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/WT_F_6/WT_F_6_Aligned.out.bam	Ref
+KO_M_1	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/KO_M_1/KO_M_1_Aligned.out.bam	Alt
+KO_F_2	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/KO_F_2/KO_F_2_Aligned.out.bam	Alt
+KO_F_3	/rhome/naotok/bigdata/Ptbp1_astrocyte/Dec24/star/KO_F_3/KO_F_3_Aligned.out.bam	Alt
